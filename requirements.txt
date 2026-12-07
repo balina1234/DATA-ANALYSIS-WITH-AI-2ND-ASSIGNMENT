@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+matplotlib
+statsmodels>=0.14
+joblib
+scikit-learn
+lightgbm
+torch
+chronos-forecasting>=2.0
